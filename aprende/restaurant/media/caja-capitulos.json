@@ -1,0 +1,62 @@
+[
+  {
+    "title": "¿Tu corte no cuadra?",
+    "text": "¿Tu corte no cuadra? Vamos a revisarlo.",
+    "start": 0,
+    "duration": 4
+  },
+  {
+    "title": "Caja → Abrir turno",
+    "text": "Empieza en Caja y pulsa Abrir turno. Para cobrar necesitas un turno abierto y los permisos de tu perfil.",
+    "start": 4,
+    "duration": 7.234
+  },
+  {
+    "title": "Cuenta el fondo inicial",
+    "text": "Cuenta el efectivo de apertura. En este ejemplo dejamos quinientos pesos para dar cambio. Guarda ese fondo.",
+    "start": 11.234,
+    "duration": 7.847
+  },
+  {
+    "title": "Registra ingresos y egresos",
+    "text": "Registra los movimientos con su motivo. Entran cien pesos de cambio del banco y salen cincuenta para hielo.",
+    "start": 19.081,
+    "duration": 7.1
+  },
+  {
+    "title": "Cancelaciones fuera de ventas",
+    "text": "Se cobraron trescientos cincuenta pesos en efectivo. Una cuenta cancelada de novecientos no se suma a las ventas.",
+    "start": 26.181,
+    "duration": 7.539
+  },
+  {
+    "title": "Cuenta el efectivo físico",
+    "text": "Termina las cuentas pendientes y cuenta el dinero del cajón. Aquí contamos novecientos pesos. Tarjeta y transferencia van aparte.",
+    "start": 33.72,
+    "duration": 9.16
+  },
+  {
+    "title": "Revisa el corte y la diferencia",
+    "text": "Pulsa Cerrar y ver el corte. Si pide tu PIN, úsalo ahí. Revisa ventas, cancelaciones, fondo, movimientos y diferencias.",
+    "start": 42.88,
+    "duration": 10.076
+  },
+  {
+    "title": "Consulta un corte anterior",
+    "text": "En Historial de cortes elige la fecha o Todas las fechas. Abre Ver corte para consultar el detalle.",
+    "start": 52.956,
+    "duration": 6.866
+  },
+  {
+    "title": "Imprime desde el detalle",
+    "text": "Desde el detalle puedes imprimir el ticket con tu impresora configurada. Reimprimir no crea otro cierre.",
+    "start": 59.822,
+    "duration": 6.947
+  },
+  {
+    "title": "Ahora hazlo tú",
+    "text": "Ahora practica el corte con datos de ejemplo y comprueba cómo se calcula el efectivo.",
+    "start": 66.769,
+    "duration": 5.466
+  }
+]

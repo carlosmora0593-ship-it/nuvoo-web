@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Tu primer pedido. Sin perderte.",
+    "text": "Tu primer pedido. Sin perderte.",
+    "start": 0,
+    "duration": 4
+  },
+  {
+    "title": "Empieza en Mesas",
+    "text": "Con tu menú configurado y el turno abierto, entra a Mesas y elige una mesa libre.",
+    "start": 4,
+    "duration": 5.538
+  },
+  {
+    "title": "¿Cuántos comensales llegaron?",
+    "text": "Indica cuántas personas llegaron y pulsa Abrir mesa. En este ejemplo son dos.",
+    "start": 9.538,
+    "duration": 5.935
+  },
+  {
+    "title": "Cada platillo, para su comensal",
+    "text": "Elige para quién es el platillo. Después toca el producto: vamos a pedir un taco.",
+    "start": 15.473,
+    "duration": 6.202
+  },
+  {
+    "title": "Elige los modificadores",
+    "text": "Selecciona la carne y las opciones que pidió el cliente. Aquí elegimos bistec.",
+    "start": 21.675,
+    "duration": 6.008
+  },
+  {
+    "title": "Una nota clara para cocina",
+    "text": "Si hace falta una indicación, escríbela en la nota. Por ejemplo: salsa aparte. Luego pulsa Agregar.",
+    "start": 27.683,
+    "duration": 8.427
+  },
+  {
+    "title": "Revisa antes de enviar",
+    "text": "Comprueba cantidad, modificadores e importe. Cuando todo esté bien, pulsa Mandar a cocina.",
+    "start": 36.109,
+    "duration": 7.09
+  },
+  {
+    "title": "Comprueba el envío",
+    "text": "Espera la confirmación y revisa el estado en la cuenta. Para volver a imprimir usa Reimprimir: evita agregar otro platillo.",
+    "start": 43.2,
+    "duration": 8.038
+  },
+  {
+    "title": "Cocina continúa desde aquí",
+    "text": "El equipo de cocina continúa desde su pantalla. La impresión necesita una estación e impresora conectadas; este ejemplo no imprime.",
+    "start": 51.238,
+    "duration": 8.87
+  },
+  {
+    "title": "Ahora hazlo tú",
+    "text": "Ahora practica con datos de ejemplo. Tus pedidos reales quedan fuera de esta práctica.",
+    "start": 60.108,
+    "duration": 6.142
+  }
+]
