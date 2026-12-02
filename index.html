@@ -406,6 +406,8 @@ footer .der{margin-left:auto}
   rpc("altas_abiertas").then(function(r){ return r.ok ? r.json() : false; }).then(function(v){
     abiertas = v === true;
     if(abiertas) [].forEach.call(document.querySelectorAll("[data-pronto]"), function(a){ a.href = ALTA; });
+    /* 1 dic 2026: con las altas abiertas el letrero decía «Altas nuevas muy pronto» junto al botón que sí funcionaba. */
+    if(abiertas) [].forEach.call(document.querySelectorAll(".pronto"), function(p){ p.textContent = "15 días gratis, sin tarjeta"; });
   }).catch(function(){});
 
   var d = document.getElementById("avisoPronto"); if(!d) return;
